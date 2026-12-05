@@ -1,0 +1,8 @@
+/target/
+/.superpowers/
+tmp_*
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
